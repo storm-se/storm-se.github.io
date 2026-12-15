@@ -124,7 +124,7 @@ http {
         default             "host=unknown";
     }
     # Needed to send end UDP firefly with flowd to support SciTags
-    log_format flowd 'end tcp $server_addr $server_port $remote_addr $remote_port $upstream_http_x_scitag_actid $upstream_http_x_scitag_expid';
+    log_format flowd 'end tcp $server_addr $server_port $remote_addr $remote_port $upstream_http_x_scitag_expid $upstream_http_x_scitag_actid';
 }
 ```
 
