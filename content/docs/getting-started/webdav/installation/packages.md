@@ -8,7 +8,7 @@ description: >
 ---
 
 StoRM WebDAV can be deployed from packages on supported RHEL platforms.
-The RPMs are hosted on the [StoRM package stable repository](https://repo.cloud.cnaf.infn.it/service/rest/repository/browse/storm-rpm-stable/).
+The RPMs are hosted on the [StoRM package stable repository](https://repo.cloud.cnaf.infn.it/repository/storm-rpm-stable/).
 
 Before installing StoRM WebDAV, make sure you have the needed [repositories][repo].
 

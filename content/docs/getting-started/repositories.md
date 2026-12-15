@@ -63,4 +63,4 @@ To install the StoRM production repository files, run the following command (as 
 yum-config-manager --add-repo https://repo.cloud.cnaf.infn.it/repository/storm/storm-stable.repo
 ```
 
-[stable-storm-repoview]: https://repo.cloud.cnaf.infn.it/service/rest/repository/browse/storm-rpm-stable/
+[stable-storm-repoview]: https://repo.cloud.cnaf.infn.it/repository/storm-rpm-stable/

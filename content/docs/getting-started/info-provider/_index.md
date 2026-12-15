@@ -18,7 +18,7 @@ StoRM Info Provider is the component of StoRM in charge of feeding resource BDII
 ## Installation
 
 StoRM Info Provider can be deployed from packages on the RHEL 9 platform.
-At the moment the RPMs are hosted on the [StoRM package beta repository](https://repo.cloud.cnaf.infn.it/service/rest/repository/browse/storm-rpm-beta/redhat9/).
+At the moment the RPMs are hosted on the [StoRM package beta repository](https://repo.cloud.cnaf.infn.it/repository/storm-rpm-beta/).
 
 ```shell
 dnf install storm-info-provider
