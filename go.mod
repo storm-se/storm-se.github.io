@@ -1,4 +1,4 @@
-module github.com/italiangrid/storm-website
+module github.com/storm-se/storm-se.github.io
 
 go 1.26.8
 

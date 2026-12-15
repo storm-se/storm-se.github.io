@@ -1,4 +1,4 @@
-baseURL = 'https://italiangrid.github.io/'
+baseURL = 'https://storm-se.github.io/'
 locale = 'en-us'
 title = 'StoRM'
 copyright = '© 2014 Istituto Nazionale di Fisica Nucleare licensed under CC BY-SA 4.0'
@@ -8,7 +8,7 @@ security.allowContent = ['.*']
     path = 'github.com/docsy/docsy/theme'
 [params]
 offlineSearch = true
-github_repo = "https://github.com/italiangrid/storm-website"
+github_repo = "https://github.com/storm-se/storm-se.github.io"
 [params.ui]
 navbar_logo = false
 showLightDarkModeMenu = true
