@@ -1,0 +1,30 @@
+baseURL = 'https://italiangrid.github.io/'
+locale = 'en-us'
+title = 'StoRM'
+copyright = '© 2014 Istituto Nazionale di Fisica Nucleare licensed under CC BY-SA 4.0'
+security.allowContent = ['.*']
+[module]
+  [[module.imports]]
+    path = 'github.com/docsy/docsy/theme'
+[params]
+offlineSearch = true
+github_repo = "https://github.com/italiangrid/storm-website"
+[params.ui]
+navbar_logo = false
+showLightDarkModeMenu = true
+[params.links]
+[[params.links.user]]
+	name = "User mailing list"
+	url = "https://lists.infn.it/sympa/info/storm-support"
+	icon = "fa fa-envelope"
+	desc = "Discussion and help from your fellow users"
+[[params.links.developer]]
+	name = "GitHub"
+	url = "https://github.com/italiangrid"
+	icon = "fab fa-github"
+	desc = "StoRM WebDAV repo"
+[[params.links.developer]]
+	name = "GitLab"
+	url = "https://baltig.infn.it/cnafsd"
+	icon = "fab fa-gitlab"
+	desc = "StoRM Tape repo"

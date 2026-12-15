@@ -1,0 +1,17 @@
+name: Check formatting
+on: push
+
+jobs:
+  check-formatting:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+      - name: Install Prettier and markdownlint-cli2
+        run: |
+          npm install prettier --save-dev
+          npm install markdownlint-cli2 --save-dev
+      - name: Check formatting with Prettier
+        run: npx prettier . --check
+      - name: Check formatting with markdownlint
+        run: npx markdownlint-cli2 "**/*.md" "#node_modules"
